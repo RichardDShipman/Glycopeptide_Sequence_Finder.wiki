@@ -43,6 +43,8 @@ Test proteome FASTA files from UniProt are available in the `test_proteomes` fol
 
 I used these test proteomes to generate a zoo of glycopeptides under constrained conditions to fit into a GitHub repo. To build full zoo, remove constraints in batch processing script.
 
+Species template: [template_species.md](template.md)
+
 | Common Name   | Scientific Name                                                                 | Taxon ID                |
 |---------------|---------------------------------------------------------------------------------|-------------------------|
 | [Alpaca](alpaca.md) | Vicugna pacos | 30538 |
